@@ -1,40 +1,23 @@
-<p align="center">
-  <img src="./assets/banner.webp" alt="CLS_AMG — Game Developer • Modder • Gamer" width="100%">
-</p>
+<img src="assets/header.svg" alt="Hi, I'm CLS_AMG. I take games apart and make them play together." width="100%">
 
-<p align="center">
-  <a href="https://github.com/CLSAMG22">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=2600&pause=900&color=C8101E&center=true&vCenter=true&width=900&lines=%3E+CODEC+140.85+%E2%80%94+connection+established;Main+project%3A+BBSC+%E2%80%94+Bloodborne+Seamless+Co-op;One+shared+campaign%2C+start+to+finish;Bosses%2C+deaths%2C+lamps%2C+Chalice+Dungeons+%E2%80%94+together;Modding+Command+%26+Conquer%3A+Zero+Hour;Building+LEGION+%E2%80%94+an+AI+that+refuses+to+lose;Every+bug+gets+Zandatsu." alt="Main project: BBSC — Bloodborne Seamless Co-op. Also: modding Command & Conquer: Zero Hour, building LEGION">
-  </a>
-</p>
+I'm a reverse engineer, modder and game developer. I work out how a game runs from its executable, then write the code that makes it do something it was never built to do. I also build my own games in Unreal Engine.
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/CLSAMG22?label=FOLLOWERS&style=for-the-badge&color=c8101e&labelColor=0a0a0c" alt="followers">
-</p>
+[**Discord**](https://discord.gg/Df7BCmfWdt) &nbsp;·&nbsp; [Reddit](https://www.reddit.com/user/FearlessSun2690/) &nbsp;·&nbsp; [Patreon](https://www.patreon.com/cw/CLS_AMG) &nbsp;·&nbsp; [Buy Me a Coffee](https://buymeacoffee.com/j2mf)
 
-<h3 align="center">⚔️ HF BLADE ARSENAL</h3>
+<img src="assets/terminal.svg" alt="whoami: reverse engineer, modder, game developer. Main project: Bloodborne Seamless Co-op. Code: C++, C, Python, TypeScript, JavaScript. Engines: Unreal, Unity. Tools: Blender, Visual Studio, PyCharm." width="100%">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-0a0a0c?style=for-the-badge&logo=cplusplus&logoColor=ff3b4a" alt="C++">
-  <img src="https://img.shields.io/badge/Python-0a0a0c?style=for-the-badge&logo=python&logoColor=ff3b4a" alt="Python">
-  <img src="https://img.shields.io/badge/Blender-0a0a0c?style=for-the-badge&logo=blender&logoColor=ff3b4a" alt="Blender">
-  <img src="https://img.shields.io/badge/DirectX-0a0a0c?style=for-the-badge" alt="DirectX">
-  <img src="https://img.shields.io/badge/CMake-0a0a0c?style=for-the-badge&logo=cmake&logoColor=ff3b4a" alt="CMake">
-  <img src="https://img.shields.io/badge/Git-0a0a0c?style=for-the-badge&logo=git&logoColor=ff3b4a" alt="Git">
-</p>
+## What I work with
 
-<p align="center">
-  <img src="./assets/strip.webp" alt="Zandatsu record — contributions" width="100%">
-</p>
+<img src="assets/tools.svg" alt="C++, C, Python, TypeScript, JavaScript, Linux, Unreal, Unity, Blender, Visual Studio, PyCharm, CMake, Git, Claude Code, Ollama, MCP, FastAPI, AWS" width="100%">
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-raiden.svg" alt="3D contribution calendar" width="100%">
-</p>
+## Bloodborne Seamless Co-op
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=CLSAMG22&hide_border=true&background=0A0A0C&ring=C8101E&fire=FF3B4A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF3B4A&sideLabels=B0B0B0&dates=7A7A80&stroke=2A2A30" alt="contribution streak" width="80%">
-</p>
+<a href="https://github.com/CLSAMG22/BBSC"><img src="assets/bbsc.webp" alt="Bloodborne Seamless Co-op" width="100%"></a>
 
-<p align="center">
-  <img src="./assets/footer.webp" alt="Metal Gear Rising: Revengeance" width="100%">
-</p>
+Play the whole of Bloodborne together, on the shadPS4 emulator. Five hunters, one session, each with their own character.
+
+**230,000+ release downloads** &nbsp;·&nbsp; **230+ stars** &nbsp;·&nbsp; **up to 5 players**
+
+[**Download**](https://github.com/CLSAMG22/BBSC/releases/latest) &nbsp;·&nbsp; [Source](https://github.com/CLSAMG22/BBSC) &nbsp;·&nbsp; [Credits](https://github.com/CLSAMG22/BBSC#credits)
+
+<img src="assets/session.svg" alt="In original co-op the session ends at every death, lamp, new area and boss kill. With BBSC, one session continues through all of them with up to five hunters." width="100%">
